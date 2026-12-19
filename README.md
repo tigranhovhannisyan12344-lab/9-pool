@@ -1,2 +1,2 @@
 # 9-pool
-Pool cool game
+Pool  game
